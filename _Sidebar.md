@@ -1,6 +1,6 @@
 # BaekJoon 풀이 
 
-+ [[🧾 #5073 : 삼각형과 세 변|baekjoon5073]]
+- [[🧾 #5073 : 삼각형과 세 변|baekjoon5073]]
 <!--
 <details>
 <summary>📝 1주차 주간 회고</summary>
